@@ -315,21 +315,21 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
+      <a href="https://github.com/wp-media" title="wp-media"><img src="https://github.com/wp-media.png" width="42" alt="wp-media"></a>
+      <br><b>wp-media</b><br><br>
+      <div align="left">
+        <a href="https://github.com/wp-media/wp-rocket/pull/8655">#8655</a> Fixes #7523: defer license-notice translation to avoid _load_textdomain_just_in_time notice<br>
+        <a href="https://github.com/wp-media/backwpup/pull/242">#242</a> Fix &quot;Next Run&quot; showing 1970 for unscheduled jobs on non-UTC sites<br>
+        <a href="https://github.com/wp-media/wp-rocket/pull/9224">#9224</a> Fixes #9123: purge cache for non-Latin URLs with uppercase percent-encoding<br>
+        <a href="https://github.com/wp-media/wp-rocket/pull/9226">#9226</a> Fixes #9223: lazyload background CSS 404 for folders with spaces or non-ASCII names<br>
+        <a href="https://github.com/wp-media/wp-rocket/pull/9225">#9225</a> Fixes #9191: store subsetted (text=) Google Fonts in separate local files<br>
+      </div>
+    </td>
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/anthropics" title="anthropics"><img src="https://github.com/anthropics.png" width="42" alt="anthropics"></a>
       <br><b>anthropics</b><br><br>
       <div align="left">
         <a href="https://github.com/anthropics/claude-code-action/pull/1762">#1762</a> fix(base-action): don't reject successful runs when num_turns exceeds maxTurns<br>
-      </div>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/wp-media" title="wp-media"><img src="https://github.com/wp-media.png" width="42" alt="wp-media"></a>
-      <br><b>wp-media</b><br><br>
-      <div align="left">
-        <a href="https://github.com/wp-media/backwpup/pull/242">#242</a> Fix &quot;Next Run&quot; showing 1970 for unscheduled jobs on non-UTC sites<br>
-        <a href="https://github.com/wp-media/wp-rocket/pull/9224">#9224</a> Fixes #9123: purge cache for non-Latin URLs with uppercase percent-encoding<br>
-        <a href="https://github.com/wp-media/wp-rocket/pull/8655">#8655</a> Fixes #7523: defer license-notice translation to avoid _load_textdomain_just_in_time notice<br>
-        <a href="https://github.com/wp-media/wp-rocket/pull/9226">#9226</a> Fixes #9223: lazyload background CSS 404 for folders with spaces or non-ASCII names<br>
-        <a href="https://github.com/wp-media/wp-rocket/pull/9225">#9225</a> Fixes #9191: store subsetted (text=) Google Fonts in separate local files<br>
       </div>
     </td>
   </tr>
