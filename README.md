@@ -323,32 +323,30 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/meta" title="meta"><img src="https://github.com/meta.png" width="42" alt="meta"></a>
-      <br><b>meta</b><br><br>
+      <a href="https://github.com/career-ops-hq" title="career-ops"><img src="https://github.com/career-ops-hq.png" width="42" alt="career-ops"></a>
+      <br><b>career-ops</b><br><br>
       <div align="left">
-        <a href="https://github.com/meta/astryx/pull/4989">#4989</a> fix(cli): skip non-codemod modules during integration codemod discovery (#4975)<br>
-        <a href="https://github.com/meta/stylex/pull/1964">#1964</a> Sort rem/em media-query breakpoints within their unit<br>
-        <a href="https://github.com/meta/docusaurus/pull/12279">#12279</a> fix(theme-classic): improve code block Copy/word-wrap button contrast (#10821)<br>
+        <a href="https://github.com/career-ops-hq/career-ops/pull/9284">#9284</a> fix(linkedin-import): stop at the alert heading above the first job<br>
+        <a href="https://github.com/career-ops-hq/career-ops/pull/8941">#8941</a> fix(openrouter-runner): read .env from the data root<br>
       </div>
     </td>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/wp-media" title="wp-media"><img src="https://github.com/wp-media.png" width="42" alt="wp-media"></a>
       <br><b>wp-media</b><br><br>
       <div align="left">
+        <a href="https://github.com/wp-media/wp-rocket/pull/9226">#9226</a> Fixes #9223: lazyload background CSS 404 for folders with spaces or non-ASCII names<br>
         <a href="https://github.com/wp-media/wp-rocket/pull/9224">#9224</a> Fixes #9123: purge cache for non-Latin URLs with uppercase percent-encoding<br>
         <a href="https://github.com/wp-media/backwpup/pull/242">#242</a> Fix &quot;Next Run&quot; showing 1970 for unscheduled jobs on non-UTC sites<br>
-        <a href="https://github.com/wp-media/wp-rocket/pull/9226">#9226</a> Fixes #9223: lazyload background CSS 404 for folders with spaces or non-ASCII names<br>
-        <a href="https://github.com/wp-media/wp-rocket/pull/9225">#9225</a> Fixes #9191: store subsetted (text=) Google Fonts in separate local files<br>
       </div>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/career-ops-hq" title="career-ops"><img src="https://github.com/career-ops-hq.png" width="42" alt="career-ops"></a>
-      <br><b>career-ops</b><br><br>
+      <a href="https://github.com/PaperMC" title="PaperMC"><img src="https://github.com/PaperMC.png" width="42" alt="PaperMC"></a>
+      <br><b>PaperMC</b><br><br>
       <div align="left">
-        <a href="https://github.com/career-ops-hq/career-ops/pull/8941">#8941</a> fix(openrouter-runner): read .env from the data root<br>
-        <a href="https://github.com/career-ops-hq/career-ops/pull/8940">#8940</a> fix(linkedin-import): skip badge lines between a job block and its link<br>
+        <a href="https://github.com/PaperMC/Paper/pull/14060">#14060</a> Fix incorrect InventoryClickEvent slots when clicking your own inventory during invsee<br>
+        <a href="https://github.com/PaperMC/Paper/pull/14111">#14111</a> Apply MerchantRecipe ingredient changes to the live offer immediately (#10708)<br>
       </div>
     </td>
     <td align="center" valign="top" width="50%">
@@ -378,20 +376,20 @@
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
+      <a href="https://github.com/meta" title="meta"><img src="https://github.com/meta.png" width="42" alt="meta"></a>
+      <br><b>meta</b><br><br>
+      <div align="left">
+        <a href="https://github.com/meta/stylex/pull/1964">#1964</a> Sort rem/em media-query breakpoints within their unit<br>
+        <a href="https://github.com/meta/docusaurus/pull/12279">#12279</a> fix(theme-classic): improve code block Copy/word-wrap button contrast (#10821)<br>
+      </div>
+    </td>
+    <td align="center" valign="top" width="50%">
       <a href="https://github.com/WordPress" title="WordPress"><img src="https://github.com/WordPress.png" width="42" alt="WordPress"></a>
       <br><b>WordPress</b><br><br>
       <div align="left">
         <a href="https://github.com/WordPress/gutenberg/pull/79653">#79653</a> Theme.json schema: allow spacing margin/padding to be defined as sides<br>
         <a href="https://github.com/WordPress/wordpress-develop/pull/12596">#12596</a> Upgrade/Install: Retry an update check whose result could not be stored.<br>
         <a href="https://github.com/WordPress/wordpress-develop/pull/12595">#12595</a> Options, Meta APIs: Avoid caching options as nonexistent after database errors.<br>
-      </div>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/PaperMC" title="PaperMC"><img src="https://github.com/PaperMC.png" width="42" alt="PaperMC"></a>
-      <br><b>PaperMC</b><br><br>
-      <div align="left">
-        <a href="https://github.com/PaperMC/Paper/pull/14060">#14060</a> Fix incorrect InventoryClickEvent slots when clicking your own inventory during invsee<br>
-        <a href="https://github.com/PaperMC/Paper/pull/14111">#14111</a> Apply MerchantRecipe ingredient changes to the live offer immediately (#10708)<br>
       </div>
     </td>
   </tr>
