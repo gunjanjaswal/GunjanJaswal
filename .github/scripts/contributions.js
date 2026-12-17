@@ -133,7 +133,7 @@ module.exports = async ({ github, core }) => {
     return readme.slice(0, s + START.length) + '\n' + body + '\n' + readme.slice(e);
   };
 
-  const GH_ICON = '<img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" />';
+  const GH_ICON = '<img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" alt="GitHub" />';
 
   const merged = await collect(`type:pr is:merged author:${USER}`, 'closed_at');
   const open = await collect(`type:pr is:open author:${USER}`, 'updated_at');

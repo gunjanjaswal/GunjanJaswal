@@ -1,17 +1,19 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2196F3,100:9333EA&height=200&section=header&text=Gunjan%20Jaswal&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Product%20Architect%20%C2%B7%20AI%20Innovation%20Catalyst%20%C2%B7%2016%2B%20Years%20Shipping&descSize=16&descAlignY=58" alt="Gunjan Jaswal" />
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Product+Architect;Innovation+AI+Catalyst;Transforming+Digital+Landscapes" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=2196F3&center=true&vCenter=true&width=435&lines=Product+Architect;Innovation+AI+Catalyst;Transforming+Digital+Landscapes" alt="Product Architect, Innovation AI Catalyst, Transforming Digital Landscapes" /></a>
 </div>
 
 <p align="center">
-  <a href="https://gunjanjaswal.me"><img src="https://img.shields.io/badge/Website-gunjanjaswal.me-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://gunjanjaswal.me"><img src="https://img.shields.io/badge/Website-gunjanjaswal.me-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Gunjan Jaswal website: gunjanjaswal.me"></a>
   <a href="https://www.linkedin.com/in/gunjanjaswal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
   <a href="https://profiles.wordpress.org/gunjanjaswal/"><img src="https://img.shields.io/badge/WordPress-Profile-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress.org Profile"></a>
   <a href="mailto:hello@gunjanjaswal.me"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center"><em>Been writing code since before it was cool to blame the AI for it.<br>Builder &middot; Fixer &middot; Full Stack &middot; 16 years, still curious.</em></p>
+
+<p align="center">I'm Gunjan Jaswal, a product architect based in India with 16 years of building for the web. I've published <a href="https://profiles.wordpress.org/gunjanjaswal/">19 free WordPress plugins on WordPress.org</a>, two <a href="https://github.com/marketplace/actions/wp-plugin-version-guard">GitHub Actions</a> for plugin authors, and a handful of Chrome extensions. More about my work at <a href="https://gunjanjaswal.me">gunjanjaswal.me</a>.</p>
 
 ## 🚀 About Me
 
@@ -86,7 +88,7 @@
 <br>
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions,git,figma,notion&perline=8" alt="Cloud, DevOps & tools" />
 <br><br>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"> <img src="https://img.shields.io/badge/RAG_Systems-4285F4?style=flat-square"> <img src="https://img.shields.io/badge/Vector_DBs-FF6B6B?style=flat-square">
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"> <img src="https://img.shields.io/badge/RAG_Systems-4285F4?style=flat-square" alt="RAG Systems"> <img src="https://img.shields.io/badge/Vector_DBs-FF6B6B?style=flat-square" alt="Vector DBs">
 
 </div>
 
@@ -98,10 +100,10 @@
 
 | Area | Expertise |
 |----------|-------------|
-| **Strategy** | <img src="https://img.shields.io/badge/Product_Roadmapping-2D4B65?style=flat-square"> <img src="https://img.shields.io/badge/Market_Analysis-4CAF50?style=flat-square"> <img src="https://img.shields.io/badge/Competitive_Research-FF5722?style=flat-square"> <img src="https://img.shields.io/badge/Go_To_Market-3F51B5?style=flat-square"> |
-| **Execution** | <img src="https://img.shields.io/badge/Agile_Methodologies-009688?style=flat-square"> <img src="https://img.shields.io/badge/Scrum-6DB33F?style=flat-square"> <img src="https://img.shields.io/badge/Kanban-0052CC?style=flat-square"> <img src="https://img.shields.io/badge/OKRs-E91E63?style=flat-square"> |
-| **User Focus** | <img src="https://img.shields.io/badge/User_Research-795548?style=flat-square"> <img src="https://img.shields.io/badge/UX_Design-9C27B0?style=flat-square"> <img src="https://img.shields.io/badge/User_Testing-607D8B?style=flat-square"> <img src="https://img.shields.io/badge/Customer_Journey_Mapping-FFC107?style=flat-square"> |
-| **Analytics** | <img src="https://img.shields.io/badge/Product_Metrics-03A9F4?style=flat-square"> <img src="https://img.shields.io/badge/A/B_Testing-673AB7?style=flat-square"> <img src="https://img.shields.io/badge/Data_Driven_Decisions-2196F3?style=flat-square"> <img src="https://img.shields.io/badge/Growth_Hacking-FF9800?style=flat-square"> |
+| **Strategy** | <img src="https://img.shields.io/badge/Product_Roadmapping-2D4B65?style=flat-square" alt="Product Roadmapping"> <img src="https://img.shields.io/badge/Market_Analysis-4CAF50?style=flat-square" alt="Market Analysis"> <img src="https://img.shields.io/badge/Competitive_Research-FF5722?style=flat-square" alt="Competitive Research"> <img src="https://img.shields.io/badge/Go_To_Market-3F51B5?style=flat-square" alt="Go To Market"> |
+| **Execution** | <img src="https://img.shields.io/badge/Agile_Methodologies-009688?style=flat-square" alt="Agile Methodologies"> <img src="https://img.shields.io/badge/Scrum-6DB33F?style=flat-square" alt="Scrum"> <img src="https://img.shields.io/badge/Kanban-0052CC?style=flat-square" alt="Kanban"> <img src="https://img.shields.io/badge/OKRs-E91E63?style=flat-square" alt="OKRs"> |
+| **User Focus** | <img src="https://img.shields.io/badge/User_Research-795548?style=flat-square" alt="User Research"> <img src="https://img.shields.io/badge/UX_Design-9C27B0?style=flat-square" alt="UX Design"> <img src="https://img.shields.io/badge/User_Testing-607D8B?style=flat-square" alt="User Testing"> <img src="https://img.shields.io/badge/Customer_Journey_Mapping-FFC107?style=flat-square" alt="Customer Journey Mapping"> |
+| **Analytics** | <img src="https://img.shields.io/badge/Product_Metrics-03A9F4?style=flat-square" alt="Product Metrics"> <img src="https://img.shields.io/badge/A/B_Testing-673AB7?style=flat-square" alt="A/B Testing"> <img src="https://img.shields.io/badge/Data_Driven_Decisions-2196F3?style=flat-square" alt="Data Driven Decisions"> <img src="https://img.shields.io/badge/Growth_Hacking-FF9800?style=flat-square" alt="Growth Hacking"> |
 
 </div>
 
@@ -114,54 +116,54 @@
 <table>
 <tr>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/user-group-man-man.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/user-group-man-man.png" width="60" alt="User Group" />
 <h3>100M+</h3>
 <p><b>Users Served</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/rocket.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/rocket.png" width="60" alt="Rocket" />
 <h3>70%</h3>
 <p><b>Engagement Increase</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/clock.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/clock.png" width="60" alt="Clock" />
 <h3>60%</h3>
 <p><b>Faster Time-to-Market</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/money-bag.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/money-bag.png" width="60" alt="Money Bag" />
 <h3>$2.5M</h3>
 <p><b>Cost Savings</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/graph.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/graph.png" width="60" alt="Graph" />
 <h3>300%</h3>
 <p><b>Revenue Growth</b></p>
 </td>
 </tr>
 <tr>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/color/96/000000/globe--v1.png" width="60"/>
+<img src="https://img.icons8.com/color/96/000000/globe--v1.png" width="60" alt="Globe" />
 <h3>3 Continents</h3>
 <p><b>International Teams Led</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/artificial-intelligence.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/artificial-intelligence.png" width="60" alt="Artificial Intelligence" />
 <h3>15+ AI</h3>
 <p><b>AI/ML Projects Delivered</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/trophy.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/trophy.png" width="60" alt="Trophy" />
 <h3>50+</h3>
 <p><b>Product Launches</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/conference-call.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/conference-call.png" width="60" alt="Conference Call" />
 <h3>200+</h3>
 <p><b>Team Members Mentored</b></p>
 </td>
 <td align="center" width="20%">
-<img src="https://img.icons8.com/fluency/96/000000/star.png" width="60"/>
+<img src="https://img.icons8.com/fluency/96/000000/star.png" width="60" alt="Star" />
 <h3>99%</h3>
 <p><b>Client Satisfaction Rate</b></p>
 </td>
@@ -172,7 +174,7 @@
 
 <br>
 
-## <img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" /> GitHub Stats
+## <img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" alt="GitHub" /> GitHub Stats
 
 <div align="center">
 <picture>
@@ -187,7 +189,7 @@
 <br>
 
 <!--START_SECTION:oss-contributions-->
-## <img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" /> Open Source Contributions
+## <img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" alt="GitHub" /> Open Source Contributions
 
 <div align="center">
 <table width="100%">
@@ -317,7 +319,7 @@
 <br>
 
 <!--START_SECTION:open-prs-->
-## <img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" /> Open Pull Requests <sub>(awaiting review)</sub>
+## <img src="https://cdn.simpleicons.org/github/8b949e" height="26" align="top" alt="GitHub" /> Open Pull Requests <sub>(awaiting review)</sub>
 
 <div align="center">
 <table width="100%">
@@ -404,7 +406,7 @@
 <div align="center">
 <!--START_SECTION:recent-repos-->
 
-<table><tr><td align="center" style="vertical-align: top; padding: 10px;"><div style="border: 2px solid #2196F3; border-radius: 15px; padding: 20px; margin: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); width: 280px; height: 300px; display: flex; flex-direction: column; justify-content: space-between;"><div><div style="margin-bottom: 15px;"><img src="https://img.shields.io/badge/Embedwise%20Video%20Embeds%20for%20YouTube-2196F3?style=for-the-badge&logo=github&logoColor=white" alt="Embedwise Video Embeds for YouTube"></div><h3 style="margin: 10px 0; color: #333; font-size: 16px;"><a href="https://github.com/gunjanjaswal/Embedwise-Video-Embeds-for-YouTube" style="text-decoration: none; color: #2196F3;">Embedwise Video Embeds for YouTube</a></h3><p style="color: #666; font-style: italic; margin: 10px 0; line-height: 1.4; font-size: 14px;">Relevant, safe YouTube videos placed through every article, picked automatically...</p></div><div style="margin-top: 15px;"><img src="https://img.shields.io/badge/Language-PHP-blue?style=flat-square"> <img src="https://img.shields.io/badge/⭐-0-yellow?style=flat-square"> <img src="https://img.shields.io/badge/Updated-Dec 15-green?style=flat-square"></div></div></td><td align="center" style="vertical-align: top; padding: 10px;"><div style="border: 2px solid #4CAF50; border-radius: 15px; padding: 20px; margin: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); width: 280px; height: 300px; display: flex; flex-direction: column; justify-content: space-between;"><div><div style="margin-bottom: 15px;"><img src="https://img.shields.io/badge/Embedwell-4CAF50?style=for-the-badge&logo=github&logoColor=white" alt="Embedwell"></div><h3 style="margin: 10px 0; color: #333; font-size: 16px;"><a href="https://github.com/gunjanjaswal/Embedwell" style="text-decoration: none; color: #4CAF50;">Embedwell</a></h3><p style="color: #666; font-style: italic; margin: 10px 0; line-height: 1.4; font-size: 14px;">A lightweight PDF embed plugin with a Gutenberg block and a shortcode. It uses t...</p></div><div style="margin-top: 15px;"><img src="https://img.shields.io/badge/Language-PHP-blue?style=flat-square"> <img src="https://img.shields.io/badge/⭐-0-yellow?style=flat-square"> <img src="https://img.shields.io/badge/Updated-Nov 8-green?style=flat-square"></div></div></td><td align="center" style="vertical-align: top; padding: 10px;"><div style="border: 2px solid #FF9800; border-radius: 15px; padding: 20px; margin: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); width: 280px; height: 300px; display: flex; flex-direction: column; justify-content: space-between;"><div><div style="margin-bottom: 15px;"><img src="https://img.shields.io/badge/WordPress%20Unique%20Upload-FF9800?style=for-the-badge&logo=github&logoColor=white" alt="WordPress Unique Upload"></div><h3 style="margin: 10px 0; color: #333; font-size: 16px;"><a href="https://github.com/gunjanjaswal/Wordpress-Unique-Upload" style="text-decoration: none; color: #FF9800;">WordPress Unique Upload</a></h3><p style="color: #666; font-style: italic; margin: 10px 0; line-height: 1.4; font-size: 14px;">Stops same-named uploads from silently overwriting each other on your cloud buck...</p></div><div style="margin-top: 15px;"><img src="https://img.shields.io/badge/Language-PHP-blue?style=flat-square"> <img src="https://img.shields.io/badge/⭐-0-yellow?style=flat-square"> <img src="https://img.shields.io/badge/Updated-Oct 19-green?style=flat-square"></div></div></td></tr></table>
+<table><tr><td align="center" style="vertical-align: top; padding: 10px;"><div style="border: 2px solid #2196F3; border-radius: 15px; padding: 20px; margin: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); width: 280px; height: 300px; display: flex; flex-direction: column; justify-content: space-between;"><div><div style="margin-bottom: 15px;"><img src="https://img.shields.io/badge/Embedwise%20Video%20Embeds%20for%20YouTube-2196F3?style=for-the-badge&logo=github&logoColor=white" alt="Embedwise Video Embeds for YouTube"></div><h3 style="margin: 10px 0; color: #333; font-size: 16px;"><a href="https://github.com/gunjanjaswal/Embedwise-Video-Embeds-for-YouTube" style="text-decoration: none; color: #2196F3;">Embedwise Video Embeds for YouTube</a></h3><p style="color: #666; font-style: italic; margin: 10px 0; line-height: 1.4; font-size: 14px;">Relevant, safe YouTube videos placed through every article, picked automatically...</p></div><div style="margin-top: 15px;"><img src="https://img.shields.io/badge/Language-PHP-blue?style=flat-square" alt="Language: PHP"> <img src="https://img.shields.io/badge/⭐-0-yellow?style=flat-square" alt="Stars: 0"> <img src="https://img.shields.io/badge/Updated-Dec 15-green?style=flat-square" alt="Updated: Dec 15"></div></div></td><td align="center" style="vertical-align: top; padding: 10px;"><div style="border: 2px solid #4CAF50; border-radius: 15px; padding: 20px; margin: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); width: 280px; height: 300px; display: flex; flex-direction: column; justify-content: space-between;"><div><div style="margin-bottom: 15px;"><img src="https://img.shields.io/badge/Embedwell-4CAF50?style=for-the-badge&logo=github&logoColor=white" alt="Embedwell"></div><h3 style="margin: 10px 0; color: #333; font-size: 16px;"><a href="https://github.com/gunjanjaswal/Embedwell" style="text-decoration: none; color: #4CAF50;">Embedwell</a></h3><p style="color: #666; font-style: italic; margin: 10px 0; line-height: 1.4; font-size: 14px;">A lightweight PDF embed plugin with a Gutenberg block and a shortcode. It uses t...</p></div><div style="margin-top: 15px;"><img src="https://img.shields.io/badge/Language-PHP-blue?style=flat-square" alt="Language: PHP"> <img src="https://img.shields.io/badge/⭐-0-yellow?style=flat-square" alt="Stars: 0"> <img src="https://img.shields.io/badge/Updated-Nov 8-green?style=flat-square" alt="Updated: Nov 8"></div></div></td><td align="center" style="vertical-align: top; padding: 10px;"><div style="border: 2px solid #FF9800; border-radius: 15px; padding: 20px; margin: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%); width: 280px; height: 300px; display: flex; flex-direction: column; justify-content: space-between;"><div><div style="margin-bottom: 15px;"><img src="https://img.shields.io/badge/WordPress%20Unique%20Upload-FF9800?style=for-the-badge&logo=github&logoColor=white" alt="WordPress Unique Upload"></div><h3 style="margin: 10px 0; color: #333; font-size: 16px;"><a href="https://github.com/gunjanjaswal/Wordpress-Unique-Upload" style="text-decoration: none; color: #FF9800;">WordPress Unique Upload</a></h3><p style="color: #666; font-style: italic; margin: 10px 0; line-height: 1.4; font-size: 14px;">Stops same-named uploads from silently overwriting each other on your cloud buck...</p></div><div style="margin-top: 15px;"><img src="https://img.shields.io/badge/Language-PHP-blue?style=flat-square" alt="Language: PHP"> <img src="https://img.shields.io/badge/⭐-0-yellow?style=flat-square" alt="Stars: 0"> <img src="https://img.shields.io/badge/Updated-Oct 19-green?style=flat-square" alt="Updated: Oct 19"></div></div></td></tr></table>
 
 <!--END_SECTION:recent-repos-->
 
@@ -412,7 +414,7 @@
 
 <br>
 
-## <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="28" align="top" /> Chrome Extensions
+## <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="28" align="top" alt="Google Chrome" /> Chrome Extensions
 
 <div align="center">
 
@@ -429,8 +431,8 @@
       <br><br>
       <b>💡 AI Prompt Library</b>
       <p>Your personal AI prompt library. Save, organize, and reuse your best prompts across ChatGPT, Claude, and Gemini.</p>
-      <img src="https://img.shields.io/badge/📚-Prompt_Library-9333EA?style=flat-square">
-      <img src="https://img.shields.io/badge/🤖-Multi_AI-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/📚-Prompt_Library-9333EA?style=flat-square" alt="Prompt Library">
+      <img src="https://img.shields.io/badge/🤖-Multi_AI-10b981?style=flat-square" alt="Multi AI">
       <br><br>
       <a href="https://chromewebstore.google.com/detail/promptvault-ai-prompt-lib/dnedgbcncppfkealibjjfjjiiinhmiag" target="_blank">
         <img src="https://img.shields.io/badge/Use_Extension-9333EA?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Use Extension">
@@ -444,8 +446,8 @@
       <br><br>
       <b>📖 Distraction-Free Reader</b>
       <p>Transform any article into a clean, focused reading experience. Remove clutter and read in peace.</p>
-      <img src="https://img.shields.io/badge/✨-Clean_Reading-6366F1?style=flat-square">
-      <img src="https://img.shields.io/badge/🎯-Focus_Mode-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/✨-Clean_Reading-6366F1?style=flat-square" alt="Clean Reading">
+      <img src="https://img.shields.io/badge/🎯-Focus_Mode-10b981?style=flat-square" alt="Focus Mode">
       <br><br>
       <a href="https://chromewebstore.google.com/detail/readflow-distraction-free/ojhbhmjbjghponmcfgbjbbcongdbppml" target="_blank">
         <img src="https://img.shields.io/badge/Use_Extension-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Use Extension">
@@ -461,8 +463,8 @@
       <br><br>
       <b>🛡️ Advanced Ad & Content Blocker</b>
       <p>Universal ad blocking, tracker protection, and paywall bypass for a cleaner, faster web.</p>
-      <img src="https://img.shields.io/badge/🚫-Block_Ads-FF5252?style=flat-square">
-      <img src="https://img.shields.io/badge/🔓-Bypass_Paywalls-4CAF50?style=flat-square">
+      <img src="https://img.shields.io/badge/🚫-Block_Ads-FF5252?style=flat-square" alt="Block Ads">
+      <img src="https://img.shields.io/badge/🔓-Bypass_Paywalls-4CAF50?style=flat-square" alt="Bypass Paywalls">
       <br><br>
       <a href="https://chromewebstore.google.com/detail/webarmor/cmeaalmogekohkcekhcknpeigjdfhjpp" target="_blank">
         <img src="https://img.shields.io/badge/Use_Extension-2B3A42?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Use Extension">
@@ -476,8 +478,8 @@
       <br><br>
       <b>🎥 QuickReel Screen Recorder</b>
       <p>100% Free screen recording with unlimited time. No watermarks, no restrictions. Private and simple.</p>
-      <img src="https://img.shields.io/badge/⏱-Unlimited_Recording-10b981?style=flat-square">
-      <img src="https://img.shields.io/badge/🔒-Privacy_First-764ba2?style=flat-square">
+      <img src="https://img.shields.io/badge/⏱-Unlimited_Recording-10b981?style=flat-square" alt="Unlimited Recording">
+      <img src="https://img.shields.io/badge/🔒-Privacy_First-764ba2?style=flat-square" alt="Privacy First">
       <br><br>
       <a href="https://chrome.google.com/webstore/detail/hgibklcpjfflipmcojiibdofgogchocf" target="_blank">
         <img src="https://img.shields.io/badge/Use_Extension-667eea?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Use Extension">
@@ -493,8 +495,8 @@
       <br><br>
       <b>🔐 Privacy Companion</b>
       <p>Your friendly privacy companion - fills forms with temporary data and provides a disposable inbox</p>
-      <img src="https://img.shields.io/badge/✉️-Temp_Email-4285F4?style=flat-square">
-      <img src="https://img.shields.io/badge/🎭-Anonymous-FF6B6B?style=flat-square">
+      <img src="https://img.shields.io/badge/✉️-Temp_Email-4285F4?style=flat-square" alt="Temp Email">
+      <img src="https://img.shields.io/badge/🎭-Anonymous-FF6B6B?style=flat-square" alt="Anonymous">
       <br><br>
       <a href="https://chromewebstore.google.com/detail/burnerbuddy/nljamhbbllnligdkpdeeehddmpcpohln" target="_blank">
         <img src="https://img.shields.io/badge/Use_Extension-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Use Extension">
@@ -508,8 +510,8 @@
       <br><br>
       <b>🚫 Cookie Banner Rejector</b>
       <p>Automatically clicks 'Reject All' on cookie banners. Take back your privacy, one click at a time.</p>
-      <img src="https://img.shields.io/badge/⚡-Auto_Reject-EA4335?style=flat-square">
-      <img src="https://img.shields.io/badge/🎯-Privacy_First-34A853?style=flat-square">
+      <img src="https://img.shields.io/badge/⚡-Auto_Reject-EA4335?style=flat-square" alt="Auto Reject">
+      <img src="https://img.shields.io/badge/🎯-Privacy_First-34A853?style=flat-square" alt="Privacy First">
       <br><br>
       <a href="https://chromewebstore.google.com/detail/justsayno-cookie-banner-r/miemfdjknfhkojieajcjladpdcbieach" target="_blank">
         <img src="https://img.shields.io/badge/Use_Extension-EA4335?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Use Extension">
@@ -520,7 +522,7 @@
 
 <br>
 
-## <img src="https://cdn.simpleicons.org/wordpress/21759B" height="28" align="top" /> WordPress Plugins
+## <img src="https://cdn.simpleicons.org/wordpress/21759B" height="28" align="top" alt="WordPress" /> WordPress Plugins
 
 <div align="center">
 
@@ -538,8 +540,8 @@
       <br><br>
       <b>🎬 Smart YouTube embeds, placed for you</b>
       <p>Finds relevant, safe YouTube videos from each post title and spreads them through the article. Official trailer first, bulk add or remove, and it stays inside the free API quota</p>
-      <img src="https://img.shields.io/badge/🛡️-Safe_Search-10b981?style=flat-square">
-      <img src="https://img.shields.io/badge/⏱️-Time_on_Page-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/🛡️-Safe_Search-10b981?style=flat-square" alt="Safe Search">
+      <img src="https://img.shields.io/badge/⏱️-Time_on_Page-4285F4?style=flat-square" alt="Time on Page">
       <br><br>
       <a href="https://wordpress.org/plugins/embedwise-video-embeds-for-youtube/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -554,8 +556,8 @@
       <br><br>
       <b>📄 Clean, responsive PDF embeds</b>
       <p>Embed a PDF right inside a post or page with a clean, full-width viewer. Add it with a block or a shortcode</p>
-      <img src="https://img.shields.io/badge/🧩-Block_&_Shortcode-21759B?style=flat-square">
-      <img src="https://img.shields.io/badge/🪶-Lightweight-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/🧩-Block_&_Shortcode-21759B?style=flat-square" alt="Block & Shortcode">
+      <img src="https://img.shields.io/badge/🪶-Lightweight-10b981?style=flat-square" alt="Lightweight">
       <br><br>
       <a href="https://wordpress.org/plugins/embedwell/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -572,8 +574,8 @@
       <br><br>
       <b>🖼️ Bulk WebP & AVIF conversion, done locally</b>
       <p>Convert your media library to WebP and AVIF with a live progress screen and per-image control, all on your own server. Fully reversible with one-click rollback.</p>
-      <img src="https://img.shields.io/badge/⚡-Performance-4CAF50?style=flat-square">
-      <img src="https://img.shields.io/badge/🏠-Fully_Local-181717?style=flat-square">
+      <img src="https://img.shields.io/badge/⚡-Performance-4CAF50?style=flat-square" alt="Performance">
+      <img src="https://img.shields.io/badge/🏠-Fully_Local-181717?style=flat-square" alt="Fully Local">
       <br><br>
       <a href="https://wordpress.org/plugins/pixel-forge/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -588,8 +590,8 @@
       <br><br>
       <b>🚦 Stop plugins loading where they're not needed</b>
       <p>Disable specific plugins on specific URL paths so their code never runs there. Fully reversible, nothing deleted, faster pages.</p>
-      <img src="https://img.shields.io/badge/⚡-Performance-4CAF50?style=flat-square">
-      <img src="https://img.shields.io/badge/🔧-Must--Use_Loader-181717?style=flat-square">
+      <img src="https://img.shields.io/badge/⚡-Performance-4CAF50?style=flat-square" alt="Performance">
+      <img src="https://img.shields.io/badge/🔧-Must--Use_Loader-181717?style=flat-square" alt="Must-Use Loader">
       <br><br>
       <a href="https://wordpress.org/plugins/loadgate-forge/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -606,8 +608,8 @@
       <br><br>
       <b>🌉 GitHub to WordPress Content Sync</b>
       <p>Publish WordPress posts from a GitHub repository. Markdown files with front matter become posts, kept in sync from the branch you choose</p>
-      <img src="https://img.shields.io/badge/🔗-GitHub_API-181717?style=flat-square">
-      <img src="https://img.shields.io/badge/📝-Markdown-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/🔗-GitHub_API-181717?style=flat-square" alt="GitHub API">
+      <img src="https://img.shields.io/badge/📝-Markdown-4285F4?style=flat-square" alt="Markdown">
       <br><br>
       <a href="https://wordpress.org/plugins/repobridgeforge/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -622,8 +624,8 @@
       <br><br>
       <b>⚡ Trim Autoloaded Option Bloat</b>
       <p>See which options bloat your autoloaded data, trace each to a likely plugin, and switch autoload off reversibly from one Tools screen</p>
-      <img src="https://img.shields.io/badge/⚡-Performance-10b981?style=flat-square">
-      <img src="https://img.shields.io/badge/🗄️-Database-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/⚡-Performance-10b981?style=flat-square" alt="Performance">
+      <img src="https://img.shields.io/badge/🗄️-Database-4285F4?style=flat-square" alt="Database">
       <br><br>
       <a href="https://wordpress.org/plugins/autoloadforge/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -639,8 +641,8 @@
       <br><br>
       <b>🚢 Move Blocks Between Sites</b>
       <p>Export a selection or the whole post to a file or the clipboard, import it anywhere, and save selections as synced patterns, all from the editor sidebar</p>
-      <img src="https://img.shields.io/badge/🧩-Block_Editor-21759B?style=flat-square">
-      <img src="https://img.shields.io/badge/↔-Cross_Site-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/🧩-Block_Editor-21759B?style=flat-square" alt="Block Editor">
+      <img src="https://img.shields.io/badge/↔-Cross_Site-4285F4?style=flat-square" alt="Cross Site">
       <br><br>
       <a href="https://wordpress.org/plugins/ferryforge/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -654,8 +656,8 @@
       <br><br>
       <b>🍪 GDPR Cookie Consent</b>
       <p>Privacy-first cookie consent banner with script blocking and per-category controls for GDPR and ePrivacy</p>
-      <img src="https://img.shields.io/badge/🔒-Privacy_First-10b981?style=flat-square">
-      <img src="https://img.shields.io/badge/⚖️-GDPR-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/🔒-Privacy_First-10b981?style=flat-square" alt="Privacy First">
+      <img src="https://img.shields.io/badge/⚖️-GDPR-4285F4?style=flat-square" alt="GDPR">
       <br><br>
       <a href="https://wordpress.org/plugins/konsentra/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -671,8 +673,8 @@
       <br><br>
       <b>⚡ Interaction to Next Paint Fixer</b>
       <p>Delays non-essential JavaScript until user interaction, then yields to the main thread to improve Google's INP Core Web Vitals</p>
-      <img src="https://img.shields.io/badge/⚡-Performance-10b981?style=flat-square">
-      <img src="https://img.shields.io/badge/📊-Core_Web_Vitals-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/⚡-Performance-10b981?style=flat-square" alt="Performance">
+      <img src="https://img.shields.io/badge/📊-Core_Web_Vitals-4285F4?style=flat-square" alt="Core Web Vitals">
       <br><br>
       <a href="https://wordpress.org/plugins/queueforge-inp-fixer/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -686,8 +688,8 @@
       <br><br>
       <b>📧 Newsletter Studio for Sendy</b>
       <p>Build responsive HTML newsletters from your posts and send via self-hosted Sendy + Amazon SES</p>
-      <img src="https://img.shields.io/badge/📨-Email_Marketing-EA4335?style=flat-square">
-      <img src="https://img.shields.io/badge/☁️-Amazon_SES-FF9900?style=flat-square">
+      <img src="https://img.shields.io/badge/📨-Email_Marketing-EA4335?style=flat-square" alt="Email Marketing">
+      <img src="https://img.shields.io/badge/☁️-Amazon_SES-FF9900?style=flat-square" alt="Amazon SES">
       <br><br>
       <a href="https://wordpress.org/plugins/quillrush-newsletter-studio-for-sendy/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -703,8 +705,8 @@
       <br><br>
       <b>☁️ WP → Static → Cloudflare</b>
       <p>Auto-export WordPress site as static HTML and deploy to Cloudflare Pages on publish</p>
-      <img src="https://img.shields.io/badge/☁️-Cloudflare-F38020?style=flat-square">
-      <img src="https://img.shields.io/badge/⚡-Static_Export-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/☁️-Cloudflare-F38020?style=flat-square" alt="Cloudflare">
+      <img src="https://img.shields.io/badge/⚡-Static_Export-4285F4?style=flat-square" alt="Static Export">
       <br><br>
       <a href="https://wordpress.org/plugins/staticforge-for-cloudflare-pages/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -718,8 +720,8 @@
       <br><br>
       <b>🪺 Conflict-Free XML Sitemaps</b>
       <p>Lightweight, conflict-free environment to hatch perfectly structured XML sitemaps</p>
-      <img src="https://img.shields.io/badge/🗺️-Sitemaps-FF9800?style=flat-square">
-      <img src="https://img.shields.io/badge/🪶-Lightweight-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/🗺️-Sitemaps-FF9800?style=flat-square" alt="Sitemaps">
+      <img src="https://img.shields.io/badge/🪶-Lightweight-10b981?style=flat-square" alt="Lightweight">
       <br><br>
       <a href="https://wordpress.org/plugins/xml-nest-creator/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -735,8 +737,8 @@
       <br><br>
       <b>☁️ Cloud Media Offload</b>
       <p>Offload your media library to Amazon S3, DigitalOcean Spaces, or Google Cloud and serve it over a CDN</p>
-      <img src="https://img.shields.io/badge/☁️-Cloud_Storage-4285F4?style=flat-square">
-      <img src="https://img.shields.io/badge/🚀-CDN_Delivery-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/☁️-Cloud_Storage-4285F4?style=flat-square" alt="Cloud Storage">
+      <img src="https://img.shields.io/badge/🚀-CDN_Delivery-10b981?style=flat-square" alt="CDN Delivery">
       <br><br>
       <a href="https://wordpress.org/plugins/g33ki-cloud-storage-for-media-library/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -750,8 +752,8 @@
       <br><br>
       <b>🤖 AI-Powered Featured Images</b>
       <p>Automatically generate beautiful featured images for your posts using AI</p>
-      <img src="https://img.shields.io/badge/🎨-AI_Generated-667eea?style=flat-square">
-      <img src="https://img.shields.io/badge/⚡-Automated-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/🎨-AI_Generated-667eea?style=flat-square" alt="AI Generated">
+      <img src="https://img.shields.io/badge/⚡-Automated-10b981?style=flat-square" alt="Automated">
       <br><br>
       <a href="https://wordpress.org/plugins/featured-image-creator-ai/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -767,8 +769,8 @@
       <br><br>
       <b>🌐 REST API Menu Endpoints</b>
       <p>Expose WordPress menus via REST API for headless CMS and decoupled applications</p>
-      <img src="https://img.shields.io/badge/🔗-REST_API-667eea?style=flat-square">
-      <img src="https://img.shields.io/badge/🎯-Headless_CMS-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/🔗-REST_API-667eea?style=flat-square" alt="REST API">
+      <img src="https://img.shields.io/badge/🎯-Headless_CMS-10b981?style=flat-square" alt="Headless CMS">
       <br><br>
       <a href="https://wordpress.org/plugins/endpointy-menus/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -782,8 +784,8 @@
       <br><br>
       <b>🚀 Performance Optimizer</b>
       <p>Automatically adds fetchpriority="high" to featured images to improve Core Web Vitals</p>
-      <img src="https://img.shields.io/badge/⚡-Performance-10b981?style=flat-square">
-      <img src="https://img.shields.io/badge/📊-Core_Web_Vitals-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/⚡-Performance-10b981?style=flat-square" alt="Performance">
+      <img src="https://img.shields.io/badge/📊-Core_Web_Vitals-4285F4?style=flat-square" alt="Core Web Vitals">
       <br><br>
       <a href="https://wordpress.org/plugins/fetchpriority-featured-image/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -799,8 +801,8 @@
       <br><br>
       <b>🗞️ Google News Sitemap</b>
       <p>Generates a Google News compatible XML sitemap for better news content indexing</p>
-      <img src="https://img.shields.io/badge/🔍-SEO-FF9800?style=flat-square">
-      <img src="https://img.shields.io/badge/📡-News_Feed-EA4335?style=flat-square">
+      <img src="https://img.shields.io/badge/🔍-SEO-FF9800?style=flat-square" alt="SEO">
+      <img src="https://img.shields.io/badge/📡-News_Feed-EA4335?style=flat-square" alt="News Feed">
       <br><br>
       <a href="https://wordpress.org/plugins/lightweight-newscast-xml-sitemap-for-google-news/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -814,8 +816,8 @@
       <br><br>
       <b>🎭 Emoji Reactions</b>
       <p>Add emoji reactions to WordPress posts and pages</p>
-      <img src="https://img.shields.io/badge/💬-Engagement-FF6B6B?style=flat-square">
-      <img src="https://img.shields.io/badge/🎨-Interactive-9C27B0?style=flat-square">
+      <img src="https://img.shields.io/badge/💬-Engagement-FF6B6B?style=flat-square" alt="Engagement">
+      <img src="https://img.shields.io/badge/🎨-Interactive-9C27B0?style=flat-square" alt="Interactive">
       <br><br>
       <a href="https://wordpress.org/plugins/emojis-for-posts-and-pages/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -831,8 +833,8 @@
       <br><br>
       <b>📄 Lead Generation Tool</b>
       <p>Lead generation tool for gated content downloads with form builder</p>
-      <img src="https://img.shields.io/badge/📊-Lead_Gen-4CAF50?style=flat-square">
-      <img src="https://img.shields.io/badge/📝-Form_Builder-2196F3?style=flat-square">
+      <img src="https://img.shields.io/badge/📊-Lead_Gen-4CAF50?style=flat-square" alt="Lead Gen">
+      <img src="https://img.shields.io/badge/📝-Form_Builder-2196F3?style=flat-square" alt="Form Builder">
       <br><br>
       <a href="https://wordpress.org/plugins/document-download-manager/" target="_blank">
         <img src="https://img.shields.io/badge/Use_Plugin-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Use Plugin">
@@ -845,7 +847,7 @@
 
 <br>
 
-## <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="28" align="top" /> GitHub Marketplace
+## <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="28" align="top" alt="GitHub Actions" /> GitHub Marketplace
 
 <div align="center">
 
@@ -863,8 +865,8 @@
       <br><br>
       <b>🛡️ Version Consistency for CI</b>
       <p>Fails your build when a WordPress plugin's version drifts across the header, readme.txt Stable tag, a version constant, and the changelog</p>
-      <img src="https://img.shields.io/badge/⚙️-GitHub_Action-2088FF?style=flat-square">
-      <img src="https://img.shields.io/badge/✅-CI_Gate-10b981?style=flat-square">
+      <img src="https://img.shields.io/badge/⚙️-GitHub_Action-2088FF?style=flat-square" alt="GitHub Action">
+      <img src="https://img.shields.io/badge/✅-CI_Gate-10b981?style=flat-square" alt="CI Gate">
       <br><br>
       <a href="https://github.com/marketplace/actions/wp-plugin-version-guard" target="_blank">
         <img src="https://img.shields.io/badge/View_on_Marketplace-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="View on Marketplace">
@@ -879,8 +881,8 @@
       <br><br>
       <b>✅ One-Step Quality Gate</b>
       <p>PHP lint, readme.txt validation, and optional WordPress Plugin Check in a single workflow step</p>
-      <img src="https://img.shields.io/badge/🧪-Quality_Gate-10b981?style=flat-square">
-      <img src="https://img.shields.io/badge/📄-Readme_Check-4285F4?style=flat-square">
+      <img src="https://img.shields.io/badge/🧪-Quality_Gate-10b981?style=flat-square" alt="Quality Gate">
+      <img src="https://img.shields.io/badge/📄-Readme_Check-4285F4?style=flat-square" alt="Readme Check">
       <br><br>
       <a href="https://github.com/marketplace/actions/wp-plugin-ci" target="_blank">
         <img src="https://img.shields.io/badge/View_on_Marketplace-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="View on Marketplace">
@@ -911,8 +913,8 @@
       <br>
       <em>Mood-first movie and TV discovery and tracker: swipe your vibe for ranked picks, jump straight to the stream, and track every show episode by episode</em>
       <br><br>
-      <img src="https://img.shields.io/badge/🍿-Discovery-9333EA?style=flat-square">
-      <img src="https://img.shields.io/badge/📺-Episode_Tracker-3B82F6?style=flat-square">
+      <img src="https://img.shields.io/badge/🍿-Discovery-9333EA?style=flat-square" alt="Discovery">
+      <img src="https://img.shields.io/badge/📺-Episode_Tracker-3B82F6?style=flat-square" alt="Episode Tracker">
       <br><br>
       <a href="https://moodplayr.com/" target="_blank">
         <img src="https://img.shields.io/badge/Visit_Site-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Site">
@@ -927,8 +929,8 @@
       <br>
       <em>Interactive game to learn blood types, compatibility and transfusion rules through hands-on play</em>
       <br><br>
-      <img src="https://img.shields.io/badge/🎓-Education-3B82F6?style=flat-square">
-      <img src="https://img.shields.io/badge/🎮-Interactive-9333EA?style=flat-square">
+      <img src="https://img.shields.io/badge/🎓-Education-3B82F6?style=flat-square" alt="Education">
+      <img src="https://img.shields.io/badge/🎮-Interactive-9333EA?style=flat-square" alt="Interactive">
       <br><br>
       <a href="https://bloodtypinggame.com/" target="_blank">
         <img src="https://img.shields.io/badge/Visit_Site-DC2626?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Site">
@@ -959,35 +961,35 @@
 <tr>
 <td align="center" width="33%">
 <a href="https://www.credly.com/badges/0667b8c1-2fdd-4b3b-8186-3d6412fcd4c0/public_url" target="_blank">
-<img src="https://img.shields.io/badge/🤖-Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" height="80"/>
+<img src="https://img.shields.io/badge/🤖-Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" height="80" alt="Generative AI" />
 </a>
 <br><br>
 <p><b>Generative AI Overview for Project Managers</b></p>
-<p><img src="https://img.shields.io/badge/PMI-March_2025-667eea?style=flat-square"/></p>
+<p><img src="https://img.shields.io/badge/PMI-March_2025-667eea?style=flat-square" alt="PMI: March 2025" /></p>
 <a href="https://www.credly.com/badges/0667b8c1-2fdd-4b3b-8186-3d6412fcd4c0/public_url" target="_blank">
-<img src="https://img.shields.io/badge/🏅_View_Credential-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
+<img src="https://img.shields.io/badge/🏅_View_Credential-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View Credential: Credly" />
 </a>
 </td>
 <td align="center" width="33%">
 <a href="https://www.credly.com/badges/96b7d534-69d3-411d-a8ed-e6eb87ec15cb" target="_blank">
-<img src="https://img.shields.io/badge/🧠-Google_AI_Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white" height="80"/>
+<img src="https://img.shields.io/badge/🧠-Google_AI_Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white" height="80" alt="Google AI Essentials" />
 </a>
 <br><br>
 <p><b>Google AI Essentials</b></p>
-<p><img src="https://img.shields.io/badge/Coursera-Oct_2024-667eea?style=flat-square&logo=coursera"/></p>
+<p><img src="https://img.shields.io/badge/Coursera-Oct_2024-667eea?style=flat-square&logo=coursera" alt="Coursera: Oct 2024" /></p>
 <a href="https://www.credly.com/badges/96b7d534-69d3-411d-a8ed-e6eb87ec15cb" target="_blank">
-<img src="https://img.shields.io/badge/🏅_View_Credential-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
+<img src="https://img.shields.io/badge/🏅_View_Credential-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View Credential: Credly" />
 </a>
 </td>
 <td align="center" width="33%">
 <a href="https://www.credly.com/badges/76c7c189-b972-4168-851f-2d5a03a9ac55" target="_blank">
-<img src="https://img.shields.io/badge/📊-Project_Management-34A853?style=for-the-badge&logo=google&logoColor=white" height="80"/>
+<img src="https://img.shields.io/badge/📊-Project_Management-34A853?style=for-the-badge&logo=google&logoColor=white" height="80" alt="Project Management" />
 </a>
 <br><br>
 <p><b>Google Project Management Professional Certificate</b></p>
-<p><img src="https://img.shields.io/badge/Coursera-Oct_2024-667eea?style=flat-square&logo=coursera"/></p>
+<p><img src="https://img.shields.io/badge/Coursera-Oct_2024-667eea?style=flat-square&logo=coursera" alt="Coursera: Oct 2024" /></p>
 <a href="https://www.credly.com/badges/76c7c189-b972-4168-851f-2d5a03a9ac55" target="_blank">
-<img src="https://img.shields.io/badge/🏅_View_Credential-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
+<img src="https://img.shields.io/badge/🏅_View_Credential-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View Credential: Credly" />
 </a>
 </td>
 </tr>
@@ -1017,24 +1019,24 @@ If you find my projects helpful and would like to support my work:
 <tr>
 <td align="center">
 <a href="https://gunjanjaswal.me">
-<img src="https://img.shields.io/badge/🌐-Website-667eea?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/🌐-Website-667eea?style=for-the-badge&logoColor=white" alt="Website" />
 </a>
 <p><b>gunjanjaswal.me</b></p>
 </td>
 <td align="center">
 <a href="mailto:hello@gunjanjaswal.me">
-<img src="https://img.shields.io/badge/📧-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/📧-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <p><b>hello@gunjanjaswal.me</b></p>
 </td>
 <td align="center">
 <a href="https://www.linkedin.com/in/gunjanjaswal/">
-<img src="https://img.shields.io/badge/💼-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/💼-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <p><b>Connect on LinkedIn</b></p>
 </td>
 <td align="center">
-<img src="https://img.shields.io/badge/🕐-Timezone-10b981?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🕐-Timezone-10b981?style=for-the-badge" alt="Timezone" />
 <p><b>UTC+5:30</b></p>
 </td>
 </tr>
