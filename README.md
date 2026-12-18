@@ -195,35 +195,10 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/WordPress" title="WordPress"><img src="https://github.com/WordPress.png" width="42" alt="WordPress"></a>
-      <br><b>WordPress</b><br><br>
-      <div align="left">
-        <a href="https://github.com/WordPress/plugin-check/pull/1488">#1488</a> Count script dependencies toward the enqueued size total (#74)<br>
-        <a href="https://github.com/WordPress/two-factor/pull/996">#996</a> Fail closed on malformed primary-provider meta (#944)<br>
-        <a href="https://github.com/WordPress/plugin-check/pull/1380">#1380</a> Add React usage check to detect React 19 incompatibilities<br>
-        <a href="https://github.com/WordPress/gutenberg/pull/79650">#79650</a> Dependency Extraction Webpack Plugin: pretty-print generated asset output<br>
-      </div>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/wp-media" title="wp-media"><img src="https://github.com/wp-media.png" width="42" alt="wp-media"></a>
-      <br><b>wp-media</b><br><br>
-      <div align="left">
-        <a href="https://github.com/wp-media/wp-rocket/pull/8655">#8655</a> Fixes #7523: defer license-notice translation to avoid _load_textdomain_just_in_time notice<br>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/Automattic" title="Automattic"><img src="https://github.com/Automattic.png" width="42" alt="Automattic"></a>
-      <br><b>Automattic</b><br><br>
-      <div align="left">
-        <a href="https://github.com/Automattic/simplenote-electron/pull/3408">#3408</a> Only apply markdown decorations when the note has markdown enabled<br>
-      </div>
-    </td>
-    <td align="center" valign="top" width="50%">
       <a href="https://github.com/career-ops-hq" title="career-ops"><img src="https://github.com/career-ops-hq.png" width="42" alt="career-ops"></a>
       <br><b>career-ops</b><br><br>
       <div align="left">
+        <a href="https://github.com/career-ops-hq/career-ops/pull/9284">#9284</a> fix(linkedin-import): stop at the alert heading above the first job<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/7016">#7016</a> fix(verify-cv-facts): soft-wrapped cv.md lines count as one statement<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/5612">#5612</a> scan-ats-full: cancel a timed-out board, don't just stop waiting on it (#5570)<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/5572">#5572</a> web inbox Skip: find the Pending heading in every mode language (#5569)<br>
@@ -237,6 +212,32 @@
         <a href="https://github.com/career-ops-hq/career-ops/pull/2206">#2206</a> fix(tracker): set SQLite busy_timeout to avoid SQLITE_BUSY under concurrent access<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/1442">#1442</a> feat(providers): add Get on Board (getonbrd) zero-auth provider<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/1352">#1352</a> fix(followup-cadence): schedule first responded follow-up with responded_initial<br>
+      </div>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/WordPress" title="WordPress"><img src="https://github.com/WordPress.png" width="42" alt="WordPress"></a>
+      <br><b>WordPress</b><br><br>
+      <div align="left">
+        <a href="https://github.com/WordPress/plugin-check/pull/1488">#1488</a> Count script dependencies toward the enqueued size total (#74)<br>
+        <a href="https://github.com/WordPress/two-factor/pull/996">#996</a> Fail closed on malformed primary-provider meta (#944)<br>
+        <a href="https://github.com/WordPress/plugin-check/pull/1380">#1380</a> Add React usage check to detect React 19 incompatibilities<br>
+        <a href="https://github.com/WordPress/gutenberg/pull/79650">#79650</a> Dependency Extraction Webpack Plugin: pretty-print generated asset output<br>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/wp-media" title="wp-media"><img src="https://github.com/wp-media.png" width="42" alt="wp-media"></a>
+      <br><b>wp-media</b><br><br>
+      <div align="left">
+        <a href="https://github.com/wp-media/wp-rocket/pull/8655">#8655</a> Fixes #7523: defer license-notice translation to avoid _load_textdomain_just_in_time notice<br>
+      </div>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/Automattic" title="Automattic"><img src="https://github.com/Automattic.png" width="42" alt="Automattic"></a>
+      <br><b>Automattic</b><br><br>
+      <div align="left">
+        <a href="https://github.com/Automattic/simplenote-electron/pull/3408">#3408</a> Only apply markdown decorations when the note has markdown enabled<br>
       </div>
     </td>
   </tr>
@@ -325,14 +326,6 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/career-ops-hq" title="career-ops"><img src="https://github.com/career-ops-hq.png" width="42" alt="career-ops"></a>
-      <br><b>career-ops</b><br><br>
-      <div align="left">
-        <a href="https://github.com/career-ops-hq/career-ops/pull/9284">#9284</a> fix(linkedin-import): stop at the alert heading above the first job<br>
-        <a href="https://github.com/career-ops-hq/career-ops/pull/8941">#8941</a> fix(openrouter-runner): read .env from the data root<br>
-      </div>
-    </td>
-    <td align="center" valign="top" width="50%">
       <a href="https://github.com/wp-media" title="wp-media"><img src="https://github.com/wp-media.png" width="42" alt="wp-media"></a>
       <br><b>wp-media</b><br><br>
       <div align="left">
@@ -341,14 +334,21 @@
         <a href="https://github.com/wp-media/backwpup/pull/242">#242</a> Fix &quot;Next Run&quot; showing 1970 for unscheduled jobs on non-UTC sites<br>
       </div>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/PaperMC" title="PaperMC"><img src="https://github.com/PaperMC.png" width="42" alt="PaperMC"></a>
       <br><b>PaperMC</b><br><br>
       <div align="left">
         <a href="https://github.com/PaperMC/Paper/pull/14060">#14060</a> Fix incorrect InventoryClickEvent slots when clicking your own inventory during invsee<br>
         <a href="https://github.com/PaperMC/Paper/pull/14111">#14111</a> Apply MerchantRecipe ingredient changes to the live offer immediately (#10708)<br>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/career-ops-hq" title="career-ops"><img src="https://github.com/career-ops-hq.png" width="42" alt="career-ops"></a>
+      <br><b>career-ops</b><br><br>
+      <div align="left">
+        <a href="https://github.com/career-ops-hq/career-ops/pull/8941">#8941</a> fix(openrouter-runner): read .env from the data root<br>
       </div>
     </td>
     <td align="center" valign="top" width="50%">
