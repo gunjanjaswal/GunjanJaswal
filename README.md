@@ -326,19 +326,19 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/permissionlesstech" title="permissionlesstech"><img src="https://github.com/permissionlesstech.png" width="42" alt="permissionlesstech"></a>
-      <br><b>permissionlesstech</b><br><br>
-      <div align="left">
-        <a href="https://github.com/permissionlesstech/bitchat-android/pull/738">#738</a> fix: order mesh public/channel timeline by source packet timestamp (#525)<br>
-        <a href="https://github.com/permissionlesstech/bitchat-android/pull/739">#739</a> fix: reassemble BLE prepared/long writes so iOS messages over 157 chars arrive (#90)<br>
-      </div>
-    </td>
-    <td align="center" valign="top" width="50%">
       <a href="https://github.com/career-ops-hq" title="career-ops"><img src="https://github.com/career-ops-hq.png" width="42" alt="career-ops"></a>
       <br><b>career-ops</b><br><br>
       <div align="left">
         <a href="https://github.com/career-ops-hq/career-ops/pull/10013">#10013</a> fix(linkedin-import): read the title from the link line in a recommendations email<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/8941">#8941</a> fix(openrouter-runner): read .env from the data root<br>
+      </div>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/permissionlesstech" title="permissionlesstech"><img src="https://github.com/permissionlesstech.png" width="42" alt="permissionlesstech"></a>
+      <br><b>permissionlesstech</b><br><br>
+      <div align="left">
+        <a href="https://github.com/permissionlesstech/bitchat-android/pull/738">#738</a> fix: order mesh public/channel timeline by source packet timestamp (#525)<br>
+        <a href="https://github.com/permissionlesstech/bitchat-android/pull/739">#739</a> fix: reassemble BLE prepared/long writes so iOS messages over 157 chars arrive (#90)<br>
       </div>
     </td>
   </tr>
