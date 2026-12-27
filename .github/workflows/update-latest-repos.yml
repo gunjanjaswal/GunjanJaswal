@@ -119,7 +119,7 @@ jobs:
       - name: Commit changes
         run: |
           git config --local user.email "gunjanjaswal@gmail.com"
-          git config --local user.name "Gunjan Jaswaal"
+          git config --local user.name "gunjanjaswal"
           git add README.md
           if git diff --staged --quiet; then
             echo "No changes to commit"
