@@ -330,7 +330,6 @@
       <br><b>career-ops</b><br><br>
       <div align="left">
         <a href="https://github.com/career-ops-hq/career-ops/pull/10013">#10013</a> fix(linkedin-import): read the title from the link line in a recommendations email<br>
-        <a href="https://github.com/career-ops-hq/career-ops/pull/8941">#8941</a> fix(openrouter-runner): read .env from the data root<br>
       </div>
     </td>
     <td align="center" valign="top" width="50%">
