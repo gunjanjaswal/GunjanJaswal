@@ -14,6 +14,8 @@ module.exports = async ({ github, core }) => {
     'Abhinav-Immigration-Services-Pvt-Ltd',
     'varunranaunmsn',
   ]);
+  // Open PRs kept off the "awaiting review" list.
+  const HIDE_OPEN_PRS = new Set(['career-ops-hq/career-ops#10013']);
   // Optional nicer descriptions; falls back to the PR title.
   const OVERRIDES = {
     'home-assistant/core#175180': 'HomeKit thermostat fan-mode casing bug + regression test',
@@ -60,6 +62,7 @@ module.exports = async ({ github, core }) => {
       const owner = m[1];
       const repo = m[2];
       if (EXCLUDE_OWNERS.has(owner)) continue;
+      if (it.state === 'open' && HIDE_OPEN_PRS.has(`${owner}/${repo}#${it.number}`)) continue;
       if (!byOrg.has(owner)) byOrg.set(owner, { owner, prs: [], latest: 0 });
       const when = Date.parse(it[whenField] || it.updated_at || 0) || 0;
       const g = byOrg.get(owner);
