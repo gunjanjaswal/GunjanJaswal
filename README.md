@@ -198,6 +198,7 @@
       <a href="https://github.com/career-ops-hq" title="career-ops"><img src="https://github.com/career-ops-hq.png" width="42" alt="career-ops"></a>
       <br><b>career-ops</b><br><br>
       <div align="left">
+        <a href="https://github.com/career-ops-hq/career-ops/pull/10013">#10013</a> fix(linkedin-import): read the title from the link line in a recommendations email<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/9284">#9284</a> fix(linkedin-import): stop at the alert heading above the first job<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/7016">#7016</a> fix(verify-cv-facts): soft-wrapped cv.md lines count as one statement<br>
         <a href="https://github.com/career-ops-hq/career-ops/pull/5612">#5612</a> scan-ats-full: cancel a timed-out board, don't just stop waiting on it (#5570)<br>
